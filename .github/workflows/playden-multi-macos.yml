@@ -2,7 +2,7 @@ name: PlaydenMulti macOS
 on: [workflow_dispatch, push]
 jobs:
   host-test:
-    runs-on: macos-26
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
         with: {submodules: recursive}
